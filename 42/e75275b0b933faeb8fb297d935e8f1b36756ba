@@ -1,0 +1,32 @@
+data.js
+  s_b953e44335a1ca::t_77bc7586b0a636 1-160
+app.js
+  s_b953e44335a1ca::t_bcddd864014f29 1-123
+styles.css
+  s_b953e44335a1ca::t_9161ec424643a6 1-202
+  s_b953e44335a1ca::t_21cb972a5f4242 203
+screens.js
+  s_b953e44335a1ca::t_a2c8e0240f0c16 1-62
+index.html
+  s_b953e44335a1ca::t_2048cc3ffcf5c0 1-30
+LICENSE
+  s_b953e44335a1ca::t_2b92412e556295 1-21
+README.md
+  s_b953e44335a1ca::t_715ff261c4461c 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "42e75275b0b933faeb8fb297d935e8f1b36756ba",
+  "prompts": {},
+  "sessions": {
+    "s_b953e44335a1ca": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f60c5dd3-4912-44c8-b2eb-655faae39914",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Djalma Araújo <djalma@nossomos.cc>"
+    }
+  }
+}
