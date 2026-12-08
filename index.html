@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CarPlay Screens</title>
-<meta name="description" content="Every CarPlay template, drawn for every app category, with demo apps.">
+<meta name="description" content="Every CarPlay and Android Auto template, drawn for every app category, with demo apps.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="top">
   <div class="wrap">
     <div class="head">
-      <h1>CarPlay Screens <span>· every template, every category</span></h1>
+      <h1>CarPlay Screens <span>· every template, every category, iOS and Android</span></h1>
       <div class="platforms" role="tablist">
-        <button class="on" role="tab" aria-selected="true">iOS · CarPlay</button>
-        <button role="tab" aria-selected="false" disabled title="Coming soon">Android Auto · soon</button>
+        <button class="on" role="tab" aria-selected="true" data-platform="ios">iOS · CarPlay</button>
+        <button role="tab" aria-selected="false" data-platform="android">Android Auto</button>
       </div>
     </div>
     <div class="filters" id="filters"></div>
   </div>
 </div>
 <main class="wrap">
-  <p class="lead">CarPlay apps can't draw their own screens. They pick one of Apple's templates and fill it with data, and the car draws it. Which templates an app may use depends on its CarPlay entitlement. The demo apps below are made up. The first app of each category shows every template that category allows.</p>
+  <p class="lead" id="lead"></p>
   <div id="content"></div>
-  <p class="foot">Drawings are simplified sketches, not Apple artwork; real screens follow the car's size and style. Rules from the <span id="source"></span>. Not affiliated with Apple.</p>
+  <p class="foot">Drawings are simplified sketches, not Apple or Google artwork; real screens follow the car's size and style. Rules from the <span id="source"></span>. Not affiliated with Apple or Google.</p>
 </main>
 <script type="module" src="app.js"></script>
 </body>

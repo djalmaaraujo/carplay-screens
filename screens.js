@@ -50,13 +50,12 @@ export const DRAW = {
   search: (c) => nav("Search", "", true) + `<div class="field">${escape(c.query)}</div>` + c.results.map((r) => row(r)).join(""),
 };
 
-export function screen(app, templateId) {
+export function screen(app, templateId, draw = DRAW) {
   const content = app.content[templateId];
   if (!content) return "";
-  const draw = DRAW[templateId];
   return `<div class="car" style="--tint:${app.color}" role="img" aria-label="${escape(app.name)} ${escape(templateId)} screen">
     <div class="dock"><span class="clock">9:41</span><i></i><i class="on"></i><i></i><i></i></div>
-    <div class="scr">${draw(content, app)}</div></div>`;
+    <div class="scr">${draw[templateId](content, app)}</div></div>`;
 }
 
-export { escape };
+export { escape, pins };

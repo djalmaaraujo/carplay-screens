@@ -3,6 +3,20 @@ export const SOURCE = {
   url: "https://developer.apple.com/download/files/CarPlay-Developer-Guide.pdf",
 };
 
+export const PLATFORM = {
+  id: "ios",
+  name: "iOS · CarPlay",
+  version: (since) => `iOS ${since}+`,
+  versions: [
+    { id: "all", name: "Any iOS" },
+    { id: "26.4", name: "iOS 26.4" },
+    { id: "27", name: "iOS 27" },
+  ],
+  limit: (cat) => `max depth ${cat.depth}${cat.depthNote ? ` (${cat.depthNote})` : ""}`,
+  blocked: "Apps with this entitlement can't show this template. Trying it throws an exception at runtime.",
+  lead: "CarPlay apps can't draw their own screens. They pick one of Apple's templates and fill it with data, and the car draws it. Which templates an app may use depends on its CarPlay entitlement. The demo apps below are made up. The first app of each category shows every template that category allows.",
+};
+
 export const TEMPLATES = [
   { id: "list", name: "List", api: "CPListTemplate", about: "Rows with text, detail, images and sections. The workhorse of every category." },
   { id: "grid", name: "Grid", api: "CPGridTemplate", about: "Up to 8 large buttons with an image and a short title." },
